@@ -33,7 +33,7 @@
 | Адаптивная вёрстка | `lib/app/app_shell.dart:200` (LayoutBuilder), `lib/features/home/home_screen.dart:324` | `test/responsive_test.dart:27-28` (phone/tablet, портрет/альбом) | OK |
 | Provider для базовых сценариев | `ChangeNotifierProvider` + `Selector` в `lib/main.dart:202,338` (AppearanceController) | `test/state_management_test.dart`, `test/appearance_controller_test.dart` | OK |
 | Riverpod/BLoC для основной логики | `flutter_riverpod` (`pubspec.yaml`), `ProviderScope` `lib/main.dart:200`, Notifier'ы в `*_controller.dart` и `*_providers.dart` | `test/project_filters_test.dart`, `test/workspace_controller_test.dart` | OK |
-| Обоснование выбора в README | [README](../../README.md#выбор-state-management) и [учебный guide](../learning/state-management.md#почему-поиск-проектов-использует-riverpod) | Текст документации | OK (дописано в этой сверке) |
+| Обоснование выбора в README | [README](../../README.md#архитектура) и [учебный guide](../learning/state-management.md#почему-поиск-проектов-использует-riverpod) | Текст документации | OK (дописано в этой сверке) |
 | REST/JSON через dio | `lib/features/github_import/data/dio_github_import_repository.dart` (`per_page`, rate limit), таймауты `lib/features/github_import/github_import_providers.dart:22-24` | `test/github_data_test.dart`, `test/github_import_controller_test.dart` | OK |
 | Сериализация JSON | Ручной разбор в data-слое (`dio_github_import_repository.dart`, `portfolio_github_codec`); `json_serializable`/`freezed` в `pubspec.yaml` отсутствуют | `test/portfolio_github_codec_test.dart` | частично (ТЗ называет json_serializable/freezed как пример, не как обязательство) |
 | loading / error / empty | `lib/shared/widgets/stackcard_async_view.dart`, `stackcard_states.dart` | `test/stackcard_async_view_test.dart` | OK |
@@ -81,11 +81,11 @@
 |:---|:---|:---|
 | 1: репозиторий и README, цель, аудитория | [README](../../README.md#о-проекте), [концепция и аудитория](product-spec.md#концепция-и-аудитория) | OK |
 | 1: 2–3 аналога | [Аналоги](product-spec.md#аналоги) | OK (дописано в этой сверке) |
-| 1: список экранов | [README](../../README.md#экраны-приложения), [Пользовательский путь и экраны](product-spec.md#пользовательский-путь-и-экраны) | OK (дописано в этой сверке) |
+| 1: список экранов | [Пользовательский путь и экраны](product-spec.md#пользовательский-путь-и-экраны) | OK (дописано в этой сверке) |
 | 1: Dart-задачи, `flutter doctor` | Не найдены в репозитории; `docs/learning/` содержит только state management | **нет** |
 | 2: экраны на статических данных, Material 3 | Phase 1 в product spec; тема `stackcard_theme.dart:156` | OK |
 | 2: эскизы экранов | `docs/redesign/screens.md`, `docs/design/previews/*.png` (рендеры с устройств, не эскизы до реализации); Figma-ссылки в `docs/design/design-system.md` | частично |
-| 3: setState → InheritedWidget → Provider и сравнение | [Один сценарий, три подхода](../learning/state-management.md#один-сценарий-три-подхода), patches в `docs/learning/patches`, краткая заметка в [README](../../README.md#выбор-state-management) | OK |
+| 3: setState → InheritedWidget → Provider и сравнение | [Один сценарий, три подхода](../learning/state-management.md#один-сценарий-три-подхода), patches в `docs/learning/patches`, краткая заметка в [README](../../README.md#архитектура) | OK |
 | 4: Riverpod, слои, Repository, DI | см. таблицу выше | OK |
 | 5: REST, JSON, состояния, debounce, refresh | см. таблицу выше | OK |
 | 6: SharedPreferences, Hive, offline | см. таблицу выше | OK |
